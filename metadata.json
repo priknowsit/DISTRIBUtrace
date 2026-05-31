@@ -1,0 +1,6 @@
+{
+  "name": "Distributrace",
+  "description": "Distributed Fault-Tolerant Security Event Pipeline visual simulator and code repository.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
